@@ -1,3 +1,2 @@
-# mylittlelinux
-A Linux to run and use in your codespace
-Welcoem to The linux that looks like windows
+#tips and tricks
+check back later for some tips and tricks on hwo to get good grades in school
